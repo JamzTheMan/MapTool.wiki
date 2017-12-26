@@ -1,4 +1,4 @@
-## <img alt="Nerps Logo" width="75" valign="bottom" src="http://maptool.nerps.net/images/nerps_logo_transparent.png"> Welcome to Nerps! A fork of RPTools MapTool & TokenTool
+## <img alt="Nerps Logo" width="75" valign="bottom" src="http://nerps.net/maptool/images/nerps_logo_transparent.png"> Welcome to Nerps! A fork of RPTools MapTool & TokenTool
 
 <br>
 You may have a few questions so let me see if I can answer them for you.
