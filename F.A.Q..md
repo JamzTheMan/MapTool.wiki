@@ -1,4 +1,5 @@
 > Where can I get some help/support?
+
 There's a few places you can reach me.
 1. To report a bug or request an enchancement -> https://github.com/JamzTheMan/MapTool/issues
 2. To chat or find other MapTool Users on Discord -> https://discord.gg/gevEtpC
