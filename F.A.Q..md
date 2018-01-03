@@ -1,3 +1,9 @@
+> Where can I get some help/support?
+There's a few places you can reach me.
+1. To report a bug or request an enchancement -> https://github.com/JamzTheMan/MapTool/issues
+2. To chat or find other MapTool Users on Discord -> https://discord.gg/gevEtpC
+3. To post general questions on the forums -> http://forums.rptools.net/viewtopic.php?f=60&t=23681
+
 > What happened to the Launcher?
 
 MapTool is now packaged using standard Oracle javapackager's Native OS executable. The normal java.exe, javac.exe, and javaw.exe are not packaged with the supplied JRE as a security precaution (preventing other programs from using the supplied JRE for nefarious reasons!). This made the Launcher obsolete and incompatible.
