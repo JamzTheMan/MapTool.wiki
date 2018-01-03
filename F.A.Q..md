@@ -17,3 +17,10 @@ _I recommend 2G to 4G for Max memory settings and a Stack Size setting of 4M._
 
 This can happen sometimes if you've entered something your system can not support or doesn't like. To clear all your settings, start MapTool with a -reset appended to the end. e.g. In windows, copy the shortcut, edit the properties, and for "Target" add -reset at the end like **C:\Users\Jamz\AppData\Local\MapTool\MapTool.exe -reset**
 _Note: Create a copy or change it back after launching MapTool otherwise it will reset your settings again!_
+
+> The -reset option isn't working, what now?
+
+You can manually edit the startup settings. They are stored in the jvmuserargs.cfg file at the following locations, specifically under the [JVMUserOverrideOptions] header:
+ * Mac: ~/Library/Application Support/net.rptools.maptool.client/packager/jvmuserargs.cfg
+ * Windows: C:\Users[username]\AppData\Roaming\net.rptools.maptool.client\packager\jvmuserargs.cfg
+ * Linux: ~/.local/net.rptools.maptool.client/packager/jvmuserargs.cfg
