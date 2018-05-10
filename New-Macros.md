@@ -1,5 +1,5 @@
 ## Work in Progress! 
-_Need to pull in the various forum post and wrap some real documentation around new macro functions in this fork...._
+_Pulling in the various forum posts and wrap some real documentation around new macro functions in this fork...._
 ___
 
 ### requestURL(string URL), return string
