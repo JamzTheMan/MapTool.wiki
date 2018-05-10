@@ -43,4 +43,5 @@ Sample:
 
 ### herolab.getImage(integer)
 Pass an interger 0-n to retrieve the image at that index of image array pulled from the Hero Lab portfolio
+
 ![Hero Lab Image Support](http://forums.rptools.net/download/file.php?id=8287)
