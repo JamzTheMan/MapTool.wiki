@@ -1,7 +1,7 @@
 * [Home](https://github.com/JamzTheMan/MapTool/wiki)
 * [F.A.Q.](https://github.com/JamzTheMan/MapTool/wiki/F.A.Q.!)
 * Macros
-  * [herolab.getImage](https://github.com/JamzTheMan/MapTool/wiki/herolab.getInfo)
+  * [herolab.getImage](https://github.com/JamzTheMan/MapTool/wiki/herolab.getImage)
   * [herolab.getInfo](https://github.com/JamzTheMan/MapTool/wiki/herolab.getInfo)
   * [herolab.getMasterName](https://github.com/JamzTheMan/MapTool/wiki/herolab.getMasterName)
   * [herolab.getStatBlock](https://github.com/JamzTheMan/MapTool/wiki/herolab.getStatBlock)
