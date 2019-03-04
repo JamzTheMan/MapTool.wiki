@@ -1,3 +1,4 @@
+### Macros
 [herolab.getImage](https://github.com/JamzTheMan/MapTool/wiki/New-Macros)
 [herolab.getInfo](https://github.com/JamzTheMan/MapTool/wiki/New-Macros)
 [herolab.getMasterName](https://github.com/JamzTheMan/MapTool/wiki/New-Macros)
