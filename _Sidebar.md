@@ -1,1 +1,2 @@
-Macros
+herolab.getInfo
+herolab.refresh
