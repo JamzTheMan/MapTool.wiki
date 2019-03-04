@@ -1,4 +1,5 @@
 * [Home](https://github.com/JamzTheMan/MapTool/wiki)
+* [F.A.Q.](https://github.com/JamzTheMan/MapTool/wiki/F.A.Q.!)
 * Macros
   * [herolab.getImage](https://github.com/JamzTheMan/MapTool/wiki/New-Macros)
   * [herolab.getInfo](https://github.com/JamzTheMan/MapTool/wiki/New-Macros)
