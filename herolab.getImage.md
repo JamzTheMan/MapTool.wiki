@@ -14,6 +14,6 @@ Returns the asset id of the image retrieved from Hero Lab for a Token. Hero Lab 
 > 2. [setTokenImage(portraitImage)]
 
 <br>
-_*Note: The index is shown next to the image when edit a token._
+_Note: The index is shown next to the image when edit a token._
 
 ![Hero Lab Image Support](http://forums.rptools.net/download/file.php?id=8287)
