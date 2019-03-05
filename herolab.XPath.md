@@ -1,7 +1,7 @@
 ##### &bull; Introduced in version 1.5.0
 This function returns data results based on the passed in XPath expression from the XML statblock. This is a reliable and easier way to get stat data from a character than using regular expression parsing of Text stat blocks.
 
-_*Note: This evaluates directly against the stored XML statblock data on the token so you do not need to first retrieve and store the XML in a variable.
+_*Note: This evaluates directly against the stored XML statblock data on the token so you do not need to first retrieve and store the XML in a variable._
 
 ### Usage
 > 1. herolab.XPath(XPath)
