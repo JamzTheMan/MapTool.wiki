@@ -1,5 +1,7 @@
 ##### &bull; Introduced in version 1.5.0
-Refresh the Hero Lab data associated with this token which will update the statblock and stored images. It will also set the tokens Portrait to the first image in Hero Lab, the tokens Portrait as the second image in Hero Lab, and the Handout image as the 3rd image in Hero Lab.
+Refresh the Hero Lab data associated with this token which will update the statblock and stored images. 
+
+It will also refresh the token's images (just like when the token is created). The token's Portrait from the first image in Hero Lab, the token's Portrait from the second image in Hero Lab, and the tokens' handout image from the 3rd image in Hero Lab.
 
 It will return a 1 if successful, otherwise it will return a 0.
 
