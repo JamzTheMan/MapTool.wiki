@@ -12,7 +12,7 @@ _*Note: This evaluates directly against the stored XML statblock data on the tok
 > 2. id - The token id of the token to name, defaults to the Current Token.
 
 ### Example
-> 1. [race = herolab.XPath('/document/public/character/race/@name')
+> 1. [race = herolab.XPath('/document/public/character/race/@name')]
 > 2. [alignment = herolab.XPath('/document/public/character/alignment/@name')]
 > 3. [improvedInit = herolab.XPath('boolean(/document/public/character/feats/feat[starts-with(@name,"Improved Initiative")])')]
 
